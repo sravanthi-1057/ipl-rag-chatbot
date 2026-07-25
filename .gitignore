@@ -1,0 +1,13 @@
+venv/
+.env
+__pycache__/
+*.pyc
+
+uploads/
+qdrant_storage/
+
+.streamlit/
+
+.DS_Store
+.idea/
+.vscode/
